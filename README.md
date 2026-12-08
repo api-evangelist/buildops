@@ -96,21 +96,21 @@ Model Context Protocol servers that expose the API to agents.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Buildops Domain Security](https://apis.io/security/buildops/buildops-domain-security/)
-- [Buildops Trust Center](https://apis.io/security/buildops/buildops-trust-center/)
-- [Buildops Vulnerability Disclosure](https://apis.io/security/buildops/buildops-vulnerability-disclosure/)
+- [BuildOps Domain Security](https://apis.io/security/buildops/buildops-domain-security/)
+- [BuildOps Trust Center](https://apis.io/security/buildops/buildops-trust-center/)
+- [BuildOps Vulnerability Disclosure](https://apis.io/security/buildops/buildops-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Buildops Plans Pricing](https://apis.io/plans/buildops/buildops-plans-pricing/)
+- [BuildOps Plans Pricing](https://apis.io/plans/buildops/buildops-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Buildops Rate Limits](https://apis.io/rate-limits/buildops/buildops-rate-limits/)
+- [BuildOps Rate Limits](https://apis.io/rate-limits/buildops/buildops-rate-limits/)
 
 ## Where to find this API
 
@@ -131,18 +131,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 34.9** — thin · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 36.5** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 75.0 |
 | Contract quality | 39.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 13.2 |
+| Operational transparency | 14.3 |
 | Developer ergonomics | 11.9 |
-| Access clarity | 60.5 |
+| Access clarity | 68.1 |
 
-**Agent readiness 32.0** — agent-ready
+**Agent readiness 31.3** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -155,7 +155,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | — |
 | OpenAPI Examples | — |
 | Rate Limit Signal | documented (partial credit) |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -167,6 +167,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
 
